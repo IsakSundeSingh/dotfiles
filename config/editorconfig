@@ -16,8 +16,6 @@ indent_size = 4
 
 [*.{md,rst,in}]
 trim_trailing_whitespace = false
-indent_style = ignore
-indent_size = ignore
 
 [*.cs]
 indent_size = 4
